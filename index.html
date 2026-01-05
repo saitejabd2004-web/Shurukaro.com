@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHURU KARO | Start Your Business Today</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<header id="home" class="hero">
+    <h1 class="hero-title">
+        Start your Own business <br>
+        <span class="typewriter" id="animatedText">with confidence.</span>
+    </h1>
+    <p>Expert resources, AI guidance, and mentorship for the next generation of founders.</p>
+    <div class="hero-btns">
+        <a href="#submit" class="btn-main shadow-pulse">Submit My Idea</a>
+        <a href="#guides" class="btn-outline">Explore Free Guides</a>
+    </div>
+</header>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Shuru Karo</div>
+        <img src="logo.jpeg" alt="Shuru Karo Logo" id="navLogo">
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#submit">Submit Idea</a></li>
+            <li><a href="#guides">Guides</a></li>
+            <li><button class="btn-primary">Login</button></li>
+        </ul>
+    </nav>
+
+    <header id="home" class="hero">
+        <h1>Start your global business <br><span>with confidence.</span></h1>
+        <p>Expert resources, AI guidance, and mentorship for the next generation of founders.</p>
+        <div class="hero-btns">
+            <a href="#submit" class="btn-main">Submit My Idea</a>
+            <a href="#guides" class="btn-outline">Explore Free Guides</a>
+        </div>
+    </header>
+
+    <section id="submit" class="container">
+        <div class="card form-card">
+            <h2>Pitch Your Business Idea</h2>
+            <p>Get a free review from our startup mentors.</p>
+            <form id="ideaForm">
+                <input type="text" id="bizName" placeholder="Business Name" required>
+                <select id="industry">
+                    <option value="tech">Tech / SaaS</option>
+                    <option value="retail">E-commerce</option>
+                    <option value="service">Service Industry</option>
+                </select>
+                <textarea id="description" placeholder="Briefly describe your idea..." rows="4" required></textarea>
+                <button type="submit" class="btn-main full-width">Send to Experts</button>
+            </form>
+            <p id="formFeedback" class="hidden success">Thank you! Our mentors will reach out via email.</p>
+        </div>
+    </section>
+
+    <div id="aiChat" class="chat-box hidden">
+        <div class="chat-header">Shuru Karo AI Guide</div>
+        <div id="chatMessages" class="chat-content">
+            <p class="bot-msg">Welcome! I'm your business assistant. What kind of business do you want to start?</p>
+        </div>
+        <div class="chat-input">
+            <input type="text" id="userInput" placeholder="Ask a question...">
+            <button id="sendBtn">Send</button>
+        </div>
+    </div>
+    
+    <button id="toggleChat" class="chat-toggle">💬 Chat with AI</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
